@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" font-family="'Noto Sans CJK SC', 'Noto Sans', sans-serif">
+<defs>
+  <radialGradient id="glowV" cx="0.18" cy="0.12" r="0.55">
+    <stop offset="0" stop-color="#7C6CFF" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#7C6CFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowC" cx="0.88" cy="0.22" r="0.5">
+    <stop offset="0" stop-color="#4CC9F0" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#4CC9F0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4CC9F0" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#4CC9F0" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.1" fill="rgba(255,255,255,0.045)"/>
+  </pattern>
+  <marker id="arrMuted" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M1 1 L7 4 L1 7 Z" fill="#7C8BA8"/>
+  </marker>
+  <marker id="arrAmber" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M1 1 L7 4 L1 7 Z" fill="#FFB547"/>
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M1 1 L7 4 L1 7 Z" fill="#4CC9F0"/>
+  </marker>
+  <marker id="arrViolet" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M1 1 L7 4 L1 7 Z" fill="#8B7CFF"/>
+  </marker>
+</defs>
+
+<rect width="1600" height="1200" fill="#0A0F1C"/>
+<rect width="1600" height="1200" fill="url(#dotGrid)"/>
+<rect width="1600" height="1200" fill="url(#glowV)"/>
+<rect width="1600" height="1200" fill="url(#glowC)"/>
+
+<rect x="60" y="47" width="10" height="10" rx="3" fill="#8B7CFF"/>
+<text x="80" y="58" font-size="13" letter-spacing="3" fill="#7C8BA8" font-weight="500">WORLD MODEL · 概念示意图</text>
+<text x="60" y="126" font-size="46" font-weight="700" fill="#F2F6FF">把世界拆成<tspan fill="#8B7CFF">碎片</tspan>，让模型逐块理解</text>
+<text x="60" y="172" font-size="20" fill="#8FA0BF">从客观世界的细微变化，到碎片模型、积分汇聚、行动反馈的一条闭环</text>
+<rect x="1188" y="54" width="120" height="34" rx="17" fill="#111A2E" stroke="rgba(255,255,255,0.10)"/>
+<text x="1248" y="76" font-size="13" fill="#A9B6CE" text-anchor="middle" font-weight="500">碎片化接入</text>
+<rect x="1320" y="54" width="96" height="34" rx="17" fill="#111A2E" stroke="rgba(255,255,255,0.10)"/>
+<text x="1368" y="76" font-size="13" fill="#A9B6CE" text-anchor="middle" font-weight="500">积分近似</text>
+<rect x="1428" y="54" width="112" height="34" rx="17" fill="#111A2E" stroke="rgba(255,255,255,0.10)"/>
+<text x="1484" y="76" font-size="13" fill="#A9B6CE" text-anchor="middle" font-weight="500">持续自进化</text>
+<g transform="translate(60 230)">
+<rect x="0" y="0" width="300" height="480" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="24" y="40" font-size="13" fill="#4CC9F0" letter-spacing="2" font-weight="600">01</text>
+<text x="24" y="72" font-size="24" font-weight="700" fill="#EEF3FF">客观世界</text>
+<text x="24" y="100" font-size="14" fill="#8B9AB8">持续发生的细微变化</text>
+<circle cx="150" cy="235" r="100" fill="none" stroke="rgba(255,255,255,0.10)" stroke-dasharray="4 7"/>
+<circle cx="92.4" cy="252.8" r="3.1" fill="#8B7CFF" fill-opacity="0.62"/>
+<circle cx="176.5" cy="301.8" r="3.0" fill="#8B7CFF" fill-opacity="0.73"/>
+<circle cx="187.4" cy="260.1" r="3.2" fill="#4CC9F0" fill-opacity="0.67"/>
+<circle cx="108.7" cy="188.5" r="2.7" fill="#8B7CFF" fill-opacity="0.93"/>
+<circle cx="125.0" cy="212.8" r="1.5" fill="#4CC9F0" fill-opacity="0.85"/>
+<circle cx="223.3" cy="251.7" r="2.3" fill="#8B7CFF" fill-opacity="0.37"/>
+<circle cx="81.5" cy="261.9" r="2.0" fill="#8B7CFF" fill-opacity="0.49"/>
+<circle cx="175.7" cy="235.7" r="3.4" fill="#FFB547" fill-opacity="0.52"/>
+<circle cx="223.4" cy="233.0" r="2.9" fill="#FFB547" fill-opacity="0.50"/>
+<circle cx="132.3" cy="233.6" r="2.2" fill="#8B7CFF" fill-opacity="0.81"/>
+<circle cx="178.8" cy="193.5" r="1.4" fill="#4CC9F0" fill-opacity="0.86"/>
+<circle cx="169.1" cy="309.0" r="2.8" fill="#8B7CFF" fill-opacity="0.58"/>
+<circle cx="96.9" cy="264.3" r="1.9" fill="#4CC9F0" fill-opacity="0.82"/>
+<circle cx="190.2" cy="259.5" r="1.6" fill="#8B7CFF" fill-opacity="0.80"/>
+<circle cx="150.6" cy="262.6" r="2.4" fill="#4CC9F0" fill-opacity="0.63"/>
+<circle cx="135.0" cy="202.1" r="2.9" fill="#8B7CFF" fill-opacity="0.46"/>
+<circle cx="193.9" cy="282.3" r="3.4" fill="#4CC9F0" fill-opacity="0.59"/>
+<circle cx="224.5" cy="235.2" r="3.2" fill="#8B7CFF" fill-opacity="0.53"/>
+<circle cx="162.5" cy="284.5" r="1.6" fill="#8B7CFF" fill-opacity="0.74"/>
+<circle cx="188.2" cy="232.4" r="2.6" fill="#4CC9F0" fill-opacity="0.36"/>
+<circle cx="174.4" cy="190.8" r="2.6" fill="#4CC9F0" fill-opacity="0.40"/>
+<circle cx="152.7" cy="297.4" r="1.7" fill="#4CC9F0" fill-opacity="0.72"/>
+<circle cx="87.6" cy="196.9" r="1.8" fill="#4CC9F0" fill-opacity="0.87"/>
+<circle cx="193.2" cy="297.9" r="1.8" fill="#8B7CFF" fill-opacity="0.50"/>
+<circle cx="144.8" cy="157.5" r="2.2" fill="#4CC9F0" fill-opacity="0.76"/>
+<circle cx="125.2" cy="237.7" r="1.5" fill="#4CC9F0" fill-opacity="0.41"/>
+<circle cx="189.2" cy="225.6" r="2.2" fill="#FFB547" fill-opacity="0.58"/>
+<circle cx="196.8" cy="203.1" r="2.8" fill="#8B7CFF" fill-opacity="0.46"/>
+<circle cx="185.9" cy="251.5" r="2.6" fill="#8B7CFF" fill-opacity="0.74"/>
+<circle cx="184.1" cy="252.2" r="1.5" fill="#4CC9F0" fill-opacity="0.80"/>
+<circle cx="115.1" cy="256.7" r="2.1" fill="#4CC9F0" fill-opacity="0.46"/>
+<circle cx="122.2" cy="221.5" r="2.3" fill="#4CC9F0" fill-opacity="0.43"/>
+<circle cx="116.5" cy="295.0" r="1.7" fill="#8B7CFF" fill-opacity="0.70"/>
+<circle cx="165.1" cy="238.4" r="3.3" fill="#4CC9F0" fill-opacity="0.77"/>
+<circle cx="213.6" cy="243.5" r="2.0" fill="#8B7CFF" fill-opacity="0.39"/>
+<circle cx="165.8" cy="253.3" r="2.9" fill="#8B7CFF" fill-opacity="0.68"/>
+<circle cx="205.8" cy="194.6" r="3.3" fill="#FFB547" fill-opacity="0.43"/>
+<circle cx="136.0" cy="256.6" r="3.1" fill="#8B7CFF" fill-opacity="0.89"/>
+<circle cx="88.1" cy="270.5" r="2.6" fill="#8B7CFF" fill-opacity="0.69"/>
+<circle cx="104.6" cy="276.4" r="1.6" fill="#8B7CFF" fill-opacity="0.39"/>
+<circle cx="181.2" cy="262.7" r="2.2" fill="#8B7CFF" fill-opacity="0.79"/>
+<circle cx="144.2" cy="173.9" r="2.5" fill="#8B7CFF" fill-opacity="0.63"/>
+<circle cx="92.5" cy="228.2" r="2.4" fill="#4CC9F0" fill-opacity="0.71"/>
+<circle cx="158.3" cy="301.6" r="2.7" fill="#8B7CFF" fill-opacity="0.82"/>
+<circle cx="74.4" cy="241.5" r="2.8" fill="#4CC9F0" fill-opacity="0.53"/>
+<circle cx="160.1" cy="268.0" r="2.3" fill="#4CC9F0" fill-opacity="0.75"/>
+<circle cx="186.3" cy="205.6" r="2.7" fill="#FFB547" fill-opacity="0.50"/>
+<circle cx="173.1" cy="169.2" r="2.2" fill="#4CC9F0" fill-opacity="0.88"/>
+<circle cx="110.2" cy="212.1" r="2.1" fill="#4CC9F0" fill-opacity="0.43"/>
+<circle cx="165.5" cy="223.1" r="2.0" fill="#4CC9F0" fill-opacity="0.92"/>
+<circle cx="176.4" cy="282.5" r="3.1" fill="#4CC9F0" fill-opacity="0.91"/>
+<circle cx="106.9" cy="274.2" r="3.1" fill="#FFB547" fill-opacity="0.54"/>
+<circle cx="204.1" cy="228.9" r="2.0" fill="#4CC9F0" fill-opacity="0.85"/>
+<circle cx="98.4" cy="193.6" r="2.0" fill="#4CC9F0" fill-opacity="0.69"/>
+<circle cx="154.1" cy="219.8" r="1.8" fill="#4CC9F0" fill-opacity="0.59"/>
+<circle cx="155.1" cy="192.9" r="3.4" fill="#4CC9F0" fill-opacity="0.83"/>
+<circle cx="171.3" cy="253.9" r="3.0" fill="#8B7CFF" fill-opacity="0.74"/>
+<circle cx="214.2" cy="217.8" r="1.9" fill="#4CC9F0" fill-opacity="0.84"/>
+<circle cx="134.5" cy="167.0" r="1.8" fill="#8B7CFF" fill-opacity="0.78"/>
+<circle cx="143.3" cy="282.4" r="2.4" fill="#FFB547" fill-opacity="0.92"/>
+<circle cx="183.6" cy="234.3" r="1.6" fill="#FFB547" fill-opacity="0.89"/>
+<circle cx="212.2" cy="207.0" r="1.8" fill="#4CC9F0" fill-opacity="0.62"/>
+<circle cx="159.9" cy="226.5" r="3.2" fill="#8B7CFF" fill-opacity="0.69"/>
+<circle cx="172.5" cy="160.5" r="3.4" fill="#8B7CFF" fill-opacity="0.55"/>
+<circle cx="112" cy="196" r="11" fill="none" stroke="#4CC9F0" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle cx="112" cy="196" r="3.2" fill="#4CC9F0"/>
+<circle cx="188" cy="266" r="13" fill="none" stroke="#8B7CFF" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle cx="188" cy="266" r="3.2" fill="#8B7CFF"/>
+<circle cx="168" cy="206" r="8" fill="none" stroke="#FFB547" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle cx="168" cy="206" r="3.2" fill="#FFB547"/>
+<circle cx="124" cy="286" r="9" fill="none" stroke="#4CC9F0" stroke-opacity="0.55" stroke-width="1.5"/>
+<circle cx="124" cy="286" r="3.2" fill="#4CC9F0"/>
+<rect x="36.5" y="127.0" width="39" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="56" y="144.5" font-size="13" fill="#C3CFE6" text-anchor="middle">光</text>
+<rect x="224.5" y="127.0" width="39" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="244" y="144.5" font-size="13" fill="#C3CFE6" text-anchor="middle">声</text>
+<rect x="232.0" y="222.0" width="52" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="258" y="239.5" font-size="13" fill="#C3CFE6" text-anchor="middle">温度</text>
+<rect x="218.0" y="317.0" width="52" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="244" y="334.5" font-size="13" fill="#C3CFE6" text-anchor="middle">语言</text>
+<rect x="30.0" y="317.0" width="52" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="56" y="334.5" font-size="13" fill="#C3CFE6" text-anchor="middle">交易</text>
+<rect x="24.0" y="222.0" width="52" height="26" rx="13" fill="#16223A" stroke="rgba(255,255,255,0.12)"/><text x="50" y="239.5" font-size="13" fill="#C3CFE6" text-anchor="middle">情绪</text>
+<text x="24" y="424" font-size="15" font-weight="500" fill="#C3CFE6">无数细微事件同时发生</text>
+<text x="24" y="452" font-size="13" fill="#8B9AB8">光、声、温度、语言、交易、情绪……</text>
+</g>
+<g transform="translate(408 230)">
+<rect x="0" y="0" width="360" height="480" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="24" y="40" font-size="13" fill="#8B7CFF" letter-spacing="2" font-weight="600">02</text>
+<text x="24" y="72" font-size="24" font-weight="700" fill="#EEF3FF">拆成碎片</text>
+<text x="24" y="100" font-size="14" fill="#8B9AB8">一个碎片，配一个尽可能小的模型</text>
+<rect x="24" y="124" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="40" cy="148" r="4" fill="#4CC9F0"/>
+<text x="52" y="153" font-size="14" font-weight="500" fill="#EEF3FF">视觉碎片</text>
+<rect x="38" y="166" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="99" y="182" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₁</text>
+<rect x="186" y="124" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="202" cy="148" r="4" fill="#4CC9F0"/>
+<text x="214" y="153" font-size="14" font-weight="500" fill="#EEF3FF">语言碎片</text>
+<rect x="200" y="166" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="261" y="182" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₂</text>
+<rect x="24" y="214" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="40" cy="238" r="4" fill="#4CC9F0"/>
+<text x="52" y="243" font-size="14" font-weight="500" fill="#EEF3FF">声学碎片</text>
+<rect x="38" y="256" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="99" y="272" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₃</text>
+<rect x="186" y="214" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="202" cy="238" r="4" fill="#4CC9F0"/>
+<text x="214" y="243" font-size="14" font-weight="500" fill="#EEF3FF">温度碎片</text>
+<rect x="200" y="256" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="261" y="272" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₄</text>
+<rect x="24" y="304" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="40" cy="328" r="4" fill="#4CC9F0"/>
+<text x="52" y="333" font-size="14" font-weight="500" fill="#EEF3FF">交易碎片</text>
+<rect x="38" y="346" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="99" y="362" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₅</text>
+<rect x="186" y="304" width="150" height="78" rx="10" fill="#0C1526" stroke="rgba(255,255,255,0.08)"/>
+<circle cx="202" cy="328" r="4" fill="#4CC9F0"/>
+<text x="214" y="333" font-size="14" font-weight="500" fill="#EEF3FF">情绪碎片</text>
+<rect x="200" y="346" width="122" height="24" rx="12" fill="rgba(139,124,255,0.12)" stroke="rgba(139,124,255,0.35)"/>
+<text x="261" y="362" font-size="12" fill="#C9C2FF" text-anchor="middle">碎片模型 M₆</text>
+<text x="24" y="424" font-size="15" font-weight="500" fill="#C3CFE6">1 个碎片 ↔ 1 个小模型</text>
+<text x="24" y="452" font-size="13" fill="#8B9AB8">局部感知、局部输出，先假设彼此解耦</text>
+</g>
+<g transform="translate(816 230)">
+<rect x="0" y="0" width="360" height="480" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="24" y="40" font-size="13" fill="#8B7CFF" letter-spacing="2" font-weight="600">03</text>
+<text x="24" y="72" font-size="24" font-weight="700" fill="#EEF3FF">积分与汇聚</text>
+<text x="24" y="100" font-size="14" fill="#8B9AB8">把局部输出拼成全局近似</text>
+<text x="24" y="136" font-size="14" fill="#C3CFE6" font-weight="500">Σ 局部模型输出 → 全局世界模型</text>
+<line x1="48" y1="170" x2="48" y2="348" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="48" y1="348" x2="336" y2="348" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="48" y1="348" x2="48" y2="354" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="120" y1="348" x2="120" y2="354" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="192" y1="348" x2="192" y2="354" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="264" y1="348" x2="264" y2="354" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="336" y1="348" x2="336" y2="354" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+<line x1="48" y1="172" x2="336" y2="172" stroke="#FFB547" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.9"/>
+<text x="336" y="162" font-size="12" fill="#FFB547" text-anchor="end">真实世界</text>
+<text x="48" y="162" font-size="12" fill="#8B9AB8">还原度</text>
+<path d="M48.0 338.0 L52.0 334.3 L56.0 330.4 L60.0 326.1 L64.0 321.5 L68.0 316.5 L72.0 311.2 L76.0 305.7 L80.0 300.3 L84.0 295.1 L88.0 290.2 L92.0 285.8 L96.0 281.9 L100.0 278.5 L104.0 275.5 L108.0 272.8 L112.0 270.3 L116.0 268.0 L120.0 265.6 L124.0 263.1 L128.0 260.4 L132.0 257.6 L136.0 254.6 L140.0 251.6 L144.0 248.5 L148.0 245.6 L152.0 242.7 L156.0 240.1 L160.0 237.7 L164.0 235.6 L168.0 233.7 L172.0 231.9 L176.0 230.3 L180.0 228.8 L184.0 227.4 L188.0 225.9 L192.0 224.3 L196.0 222.7 L200.0 221.0 L204.0 219.3 L208.0 217.6 L212.0 215.9 L216.0 214.2 L220.0 212.7 L224.0 211.3 L228.0 210.0 L232.0 208.8 L236.0 207.7 L240.0 206.7 L244.0 205.7 L248.0 204.8 L252.0 203.9 L256.0 203.0 L260.0 202.0 L264.0 201.1 L268.0 200.1 L272.0 199.1 L276.0 198.2 L280.0 197.2 L284.0 196.3 L288.0 195.4 L292.0 194.6 L296.0 193.9 L300.0 193.2 L304.0 192.6 L308.0 192.0 L312.0 191.5 L316.0 190.9 L320.0 190.4 L324.0 189.8 L328.0 189.3 L332.0 188.7 L336.0 188.1 L336 348 L48 348 Z" fill="url(#curveFill)"/>
+<path d="M48.0 338.0 L52.0 334.3 L56.0 330.4 L60.0 326.1 L64.0 321.5 L68.0 316.5 L72.0 311.2 L76.0 305.7 L80.0 300.3 L84.0 295.1 L88.0 290.2 L92.0 285.8 L96.0 281.9 L100.0 278.5 L104.0 275.5 L108.0 272.8 L112.0 270.3 L116.0 268.0 L120.0 265.6 L124.0 263.1 L128.0 260.4 L132.0 257.6 L136.0 254.6 L140.0 251.6 L144.0 248.5 L148.0 245.6 L152.0 242.7 L156.0 240.1 L160.0 237.7 L164.0 235.6 L168.0 233.7 L172.0 231.9 L176.0 230.3 L180.0 228.8 L184.0 227.4 L188.0 225.9 L192.0 224.3 L196.0 222.7 L200.0 221.0 L204.0 219.3 L208.0 217.6 L212.0 215.9 L216.0 214.2 L220.0 212.7 L224.0 211.3 L228.0 210.0 L232.0 208.8 L236.0 207.7 L240.0 206.7 L244.0 205.7 L248.0 204.8 L252.0 203.9 L256.0 203.0 L260.0 202.0 L264.0 201.1 L268.0 200.1 L272.0 199.1 L276.0 198.2 L280.0 197.2 L284.0 196.3 L288.0 195.4 L292.0 194.6 L296.0 193.9 L300.0 193.2 L304.0 192.6 L308.0 192.0 L312.0 191.5 L316.0 190.9 L320.0 190.4 L324.0 189.8 L328.0 189.3 L332.0 188.7 L336.0 188.1" fill="none" stroke="#4CC9F0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="290" cy="195.0" r="5" fill="#4CC9F0" stroke="#0A0F1C" stroke-width="2"/>
+<text x="330" y="212" font-size="15" font-weight="700" fill="#4CC9F0" text-anchor="end">≈ 99%</text>
+<text x="336" y="368" font-size="12" fill="#8B9AB8" text-anchor="end">碎片覆盖 · 时间</text>
+<text x="24" y="424" font-size="15" font-weight="500" fill="#C3CFE6">碎片越多、越互补，越接近真实</text>
+<text x="24" y="452" font-size="13" fill="#8B9AB8">但积分只能逼近，无法等同于整体</text>
+</g>
+<g transform="translate(1224 230)">
+<rect x="0" y="0" width="316" height="480" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="24" y="40" font-size="13" fill="#FFB547" letter-spacing="2" font-weight="600">04</text>
+<text x="24" y="72" font-size="24" font-weight="700" fill="#EEF3FF">决策与行动</text>
+<text x="24" y="100" font-size="14" fill="#8B9AB8">理解之后，必须作用于现实</text>
+<rect x="48" y="116" width="220" height="58" rx="12" fill="rgba(139,124,255,0.14)" stroke="#8B7CFF" stroke-width="1.5"/>
+<text x="158" y="141" font-size="16" font-weight="600" fill="#E6E2FF" text-anchor="middle">AGI 全局模型</text>
+<text x="158" y="163" font-size="12" fill="#B9B0F5" text-anchor="middle">理解 · 预测 · 推理</text>
+<path d="M158 177 V191" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<rect x="48" y="194" width="220" height="34" rx="8" fill="#0C1526" stroke="rgba(139,124,255,0.35)"/>
+<text x="158" y="216" font-size="13" fill="#C9C2FF" text-anchor="middle">输出：判断 · 计划 · 指令</text>
+<path d="M158 231 V243" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<rect x="48" y="246" width="104" height="40" rx="8" fill="#0C1526" stroke="rgba(255,181,71,0.30)"/>
+<text x="100" y="271" font-size="13" fill="#FFD79A" text-anchor="middle">机器人</text>
+<rect x="164" y="246" width="104" height="40" rx="8" fill="#0C1526" stroke="rgba(255,181,71,0.30)"/>
+<text x="216" y="271" font-size="13" fill="#FFD79A" text-anchor="middle">软件</text>
+<rect x="48" y="296" width="104" height="40" rx="8" fill="#0C1526" stroke="rgba(255,181,71,0.30)"/>
+<text x="100" y="321" font-size="13" fill="#FFD79A" text-anchor="middle">API</text>
+<rect x="164" y="296" width="104" height="40" rx="8" fill="#0C1526" stroke="rgba(255,181,71,0.30)"/>
+<text x="216" y="321" font-size="13" fill="#FFD79A" text-anchor="middle">组织流程</text>
+<path d="M158 338 V353" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<rect x="48" y="356" width="220" height="42" rx="21" fill="rgba(255,181,71,0.12)" stroke="#FFB547" stroke-width="1.5"/>
+<text x="158" y="382" font-size="15" font-weight="600" fill="#FFD79A" text-anchor="middle">改变真实世界</text>
+<text x="24" y="424" font-size="15" font-weight="500" fill="#C3CFE6">行动闭合回路，理解才有落点</text>
+<text x="24" y="452" font-size="13" fill="#8B9AB8">新的变化，再次成为输入</text>
+</g>
+<path d="M368 470 H404" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<text x="386" y="452" font-size="13" fill="#8B9AB8" text-anchor="middle">拆解</text>
+<path d="M776 470 H812" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<text x="794" y="452" font-size="13" fill="#8B9AB8" text-anchor="middle">汇聚</text>
+<path d="M1184 470 H1220" fill="none" stroke="#7C8BA8" stroke-width="1.5" marker-end="url(#arrMuted)"/>
+<text x="1202" y="452" font-size="13" fill="#8B9AB8" text-anchor="middle">决策</text>
+<path d="M1382 712 V756 Q1382 772 1366 772 H226 Q210 772 210 756 V714" fill="none" stroke="#FFB547" stroke-width="2" stroke-linecap="round" marker-end="url(#arrAmber)"/>
+<text x="796" y="756" font-size="14" fill="#8FA0BF" text-anchor="middle">行动改变世界 <tspan fill="#FFB547">→</tspan> 产生新的细微变化 <tspan fill="#FFB547">→</tspan> 再次被感知</text>
+<g transform="translate(60 820)">
+<rect x="0" y="0" width="725" height="290" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)"/>
+<rect x="28" y="26" width="96" height="28" rx="14" fill="rgba(255,181,71,0.14)" stroke="rgba(255,181,71,0.5)"/>
+<text x="76" y="45" font-size="13" fill="#FFD08A" text-anchor="middle" font-weight="500">裂缝 ①</text>
+<text x="28" y="96" font-size="26" font-weight="700" fill="#F1F5FF">世界不是可加的碎片</text>
+<text x="28" y="146" font-size="16" fill="#A9B6CE">碎片之间存在耦合、纠缠、非线性与涌现。</text>
+<text x="28" y="182" font-size="16" fill="#A9B6CE">量子纠缠、生态反馈、市场情绪……整体 ≠ 局部之和。</text>
+<text x="28" y="218" font-size="16" fill="#A9B6CE">积分可以逼近真实，但无法等同于真实。</text>
+<text x="28" y="254" font-size="16" fill="#A9B6CE">所以「99%」只能是工程目标，不是数学保证。</text>
+<rect x="548" y="94" width="18" height="18" rx="4" fill="rgba(76,201,240,0.12)" stroke="rgba(76,201,240,0.7)"/>
+<rect x="570" y="94" width="18" height="18" rx="4" fill="rgba(76,201,240,0.12)" stroke="rgba(76,201,240,0.7)"/>
+<rect x="592" y="94" width="18" height="18" rx="4" fill="rgba(76,201,240,0.12)" stroke="rgba(76,201,240,0.7)"/>
+<text x="579" y="132" font-size="12" fill="#8B9AB8" text-anchor="middle">碎片</text>
+<text x="626" y="114" font-size="26" fill="#FFB547" text-anchor="middle">≠</text>
+<rect x="646" y="84" width="52" height="52" rx="12" fill="rgba(255,181,71,0.10)" stroke="#FFB547"/>
+<text x="672" y="116" font-size="13" fill="#FFD79A" text-anchor="middle">整体</text>
+<text x="620" y="172" font-size="13" fill="#8B9AB8" text-anchor="middle">耦合 · 纠缠 · 涌现</text>
+</g>
+<g transform="translate(815 820)">
+<rect x="0" y="0" width="725" height="290" rx="16" fill="#101A2C" stroke="rgba(255,255,255,0.09)"/>
+<rect x="28" y="26" width="96" height="28" rx="14" fill="rgba(255,107,129,0.14)" stroke="rgba(255,107,129,0.5)"/>
+<text x="76" y="45" font-size="13" fill="#FFB3BF" text-anchor="middle" font-weight="500">裂缝 ②</text>
+<text x="28" y="96" font-size="26" font-weight="700" fill="#F1F5FF">模型必须能够自进化</text>
+<text x="28" y="146" font-size="16" fill="#A9B6CE">世界分布持续漂移，今天的理解明天可能失效。</text>
+<text x="28" y="182" font-size="16" fill="#A9B6CE">模型需要在线学习、自我评估、主动探索，</text>
+<text x="28" y="218" font-size="16" fill="#A9B6CE">甚至改写自身结构——否则世界模型很快变成旧地图。</text>
+<text x="28" y="254" font-size="16" fill="#A9B6CE">而自进化的前提，是先有稳定的自我评估。</text>
+<path d="M638.0 92.3 A38 38 0 1 1 587.6 121.4" fill="none" stroke="#4CC9F0" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrCyan)"/>
+<text x="625" y="133" font-size="14" fill="#C3CFE6" text-anchor="middle">自进化</text>
+<text x="625" y="196" font-size="13" fill="#8B9AB8" text-anchor="middle">在线学习 · 自我修正</text>
+</g>
+<text x="60" y="1168" font-size="13" fill="#5E6B85">概念示意图 · 用于讨论「世界模型」的一种想象，不代表已实现的技术路线</text>
+<circle cx="1306" cy="1163" r="4" fill="#4CC9F0"/>
+<text x="1316" y="1168" font-size="13" fill="#8B9AB8">世界数据</text>
+<circle cx="1392" cy="1163" r="4" fill="#8B7CFF"/>
+<text x="1402" y="1168" font-size="13" fill="#8B9AB8">模型推理</text>
+<circle cx="1478" cy="1163" r="4" fill="#FFB547"/>
+<text x="1488" y="1168" font-size="13" fill="#8B9AB8">现实行动</text>
+</svg>
